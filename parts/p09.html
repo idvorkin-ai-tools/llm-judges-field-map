@@ -69,7 +69,7 @@
   <h2 id="no-check">When there is nothing to check against</h2>
 
   <h3 id="humans-disagree">(a) The humans do not agree</h3>
-  <p>A judge is validated against people. If two trained labelers agree at kappa 0.49, as in <a href="p04.html">unit 04</a>, that is a ceiling: with humans the only yardstick, the model can at most match them. Parity at a low number is still a low number. <a href="https://arxiv.org/abs/2306.05685" target="_blank" rel="noopener">Zheng et al. 2023</a> report GPT-4 at over 80% agreement with human preferences, &ldquo;the same level of agreement between humans&rdquo;: good news because the human level was high.</p>
+  <p>A judge is validated against people. If two trained labelers agree at kappa 0.49, as in <a href="p04.html">unit 04</a>, that is the bar: with single raters the only yardstick, there is little room to show that a model is better than they are. Parity at a low number is still a low number. <a href="https://arxiv.org/abs/2306.05685" target="_blank" rel="noopener">Zheng et al. 2023</a> report GPT-4 at over 80% agreement with human preferences, &ldquo;the same level of agreement between humans&rdquo;: good news because the human level was high.</p>
   <p>Low agreement means fix the policy, not the judge: people disagreeing a quarter of the time are telling you the rubric leaves room for taste. Igor's recipe puts <a href="https://idvork.in/subjective-evals#2-make-sure-humans-can-apply-the-policy-consistently" target="_blank" rel="noopener">consistent human application</a> before automation; otherwise you get a fast, cheap, confident version of the disagreement. And mind the <span class="term" data-term="kappa-paradox"><a href="math.html#paradox">kappa paradox</a></span>: with rare failures, 92% raw agreement can sit at kappa 0.29.</p>
   <div class="mx case">
     <div data-m="hire"><span class="mlabel">Two interviewers, one candidate</span><p>Ana and Ben split on a quarter of candidates; a model imitating either inherits the split. The fix comes first: anchored answers on the scorecard, so both score the same thing.</p></div>
@@ -176,7 +176,7 @@
   <div class="mx case">
     <div data-m="hire"><span class="mlabel">Why loops have several interviewers</span><p>No serious process lets one interview decide; the decision is made over several interviewers' notes. One score is an input, as a judge's should be.</p></div>
     <div data-m="review"><span class="mlabel">The distribution and the person</span><p>A committee can defend &ldquo;this team's forty ratings run high&rdquo;. Deciding one person is &ldquo;meets&rdquo;, not &ldquo;exceeds&rdquo;, takes a discussion of their work.</p></div>
-    <div data-m="wine"><span class="mlabel">A gold medal is a single item</span><p>Across 13 U.S. competitions, of 2,440 wines entered in more than three, 47 percent won a Gold somewhere, and 84 percent of those also won nothing elsewhere (<a href="https://doi.org/10.1017/s1931436100000638" target="_blank" rel="noopener">Hodgson 2009</a>). One medal is one judgement.</p></div>
+    <div data-m="wine"><span class="mlabel">A gold medal is a single item</span><p>Across 13 U.S. competitions, of 2,440 wines entered in more than three, 47 percent won a Gold somewhere, and 84 percent of those also won nothing at another (<a href="https://doi.org/10.1017/s1931436100000638" target="_blank" rel="noopener">Hodgson 2009</a>). One medal is one judgement.</p></div>
     <div data-m="med"><span class="mlabel">Programme audits versus patients</span><p>Programmes are audited on recall and detection rates over thousands of reads. For one patient, the read starts a pathway that ends in biopsy or follow-up.</p></div>
     <div data-m="ump"><span class="mlabel">Season accuracy, single pitch</span><p>A season's evidence can make an umpire excellent and still say nothing about the 3&ndash;2 pitch in the ninth, which is why that pitch can be challenged.</p></div>
   </div>
@@ -267,7 +267,7 @@
 
   <h2 id="can-say">What you can say now</h2>
   <ul>
-    <li>A judge cannot be shown to beat the humans it is validated against; low human kappa means fix the policy.</li>
+    <li>With only single human labels to check against, a judge can hardly be shown to beat the humans; low human kappa means fix the policy.</li>
     <li>Self-preference and optimisation pressure break independence; tune against a judge and its validation is stale.</li>
     <li>Validation holds for items like the gold set; new task, language or surface needs fresh labels.</li>
     <li>Sensitivity 0.80 and specificity 0.85 give precision 0.696 at 30% prevalence and 0.219 at 5%: for rare failures, a screen.</li>
